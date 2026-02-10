@@ -1,0 +1,38 @@
+[
+{
+  "directory": "E:/paralela/r_omp_ser_simd/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2  -fopenmp  -g -o CMakeFiles\\fractal_julia.dir\\Debug\\main.cpp.obj -c E:\\paralela\\r_omp_ser_simd\\main.cpp",
+  "file": "E:/paralela/r_omp_ser_simd/main.cpp",
+  "output": "E:/paralela/r_omp_ser_simd/build/CMakeFiles/fractal_julia.dir/Debug/main.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2  -fopenmp  -g -o CMakeFiles\\fractal_julia.dir\\Debug\\implementaciones.cpp.obj -c E:\\paralela\\r_omp_ser_simd\\implementaciones.cpp",
+  "file": "E:/paralela/r_omp_ser_simd/implementaciones.cpp",
+  "output": "E:/paralela/r_omp_ser_simd/build/CMakeFiles/fractal_julia.dir/Debug/implementaciones.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2  -fopenmp  -O3 -DNDEBUG -o CMakeFiles\\fractal_julia.dir\\Release\\main.cpp.obj -c E:\\paralela\\r_omp_ser_simd\\main.cpp",
+  "file": "E:/paralela/r_omp_ser_simd/main.cpp",
+  "output": "E:/paralela/r_omp_ser_simd/build/CMakeFiles/fractal_julia.dir/Release/main.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2  -fopenmp  -O3 -DNDEBUG -o CMakeFiles\\fractal_julia.dir\\Release\\implementaciones.cpp.obj -c E:\\paralela\\r_omp_ser_simd\\implementaciones.cpp",
+  "file": "E:/paralela/r_omp_ser_simd/implementaciones.cpp",
+  "output": "E:/paralela/r_omp_ser_simd/build/CMakeFiles/fractal_julia.dir/Release/implementaciones.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2  -fopenmp  -O2 -g -DNDEBUG -o CMakeFiles\\fractal_julia.dir\\RelWithDebInfo\\main.cpp.obj -c E:\\paralela\\r_omp_ser_simd\\main.cpp",
+  "file": "E:/paralela/r_omp_ser_simd/main.cpp",
+  "output": "E:/paralela/r_omp_ser_simd/build/CMakeFiles/fractal_julia.dir/RelWithDebInfo/main.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2  -fopenmp  -O2 -g -DNDEBUG -o CMakeFiles\\fractal_julia.dir\\RelWithDebInfo\\implementaciones.cpp.obj -c E:\\paralela\\r_omp_ser_simd\\implementaciones.cpp",
+  "file": "E:/paralela/r_omp_ser_simd/implementaciones.cpp",
+  "output": "E:/paralela/r_omp_ser_simd/build/CMakeFiles/fractal_julia.dir/RelWithDebInfo/implementaciones.cpp.obj"
+}
+]

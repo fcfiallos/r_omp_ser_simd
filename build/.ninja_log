@@ -1,0 +1,7 @@
+# ninja log v7
+17	6223	7923989319882719	CMakeFiles/fractal_julia.dir/Debug/main.cpp.obj	e7c3999810d8e8f3
+108	3611	7923991776251573	CMakeFiles/fractal_julia.dir/Debug/implementaciones.cpp.obj	a198f4145b04f004
+3615	8274	7923991811390696	Debug/fractal_julia.exe	ce66fba074fc299b
+207	4164	7923997631112336	CMakeFiles/fractal_julia.dir/Debug/implementaciones.cpp.obj	a198f4145b04f004
+28	5267	7923997629306305	CMakeFiles/fractal_julia.dir/Debug/main.cpp.obj	e7c3999810d8e8f3
+5267	8943	7923997681697972	Debug/fractal_julia.exe	ce66fba074fc299b
